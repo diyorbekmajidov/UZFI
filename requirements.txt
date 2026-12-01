@@ -1,4 +1,4 @@
-django==4.1.2
+django==5.2.17
 djangorestframework
 django-ckeditor
 django-cors-headers 
